@@ -1,0 +1,1 @@
+El siguiente es un programa de Arduino para crear una alarma con un sensor de puerta, la salida sera hacie un buzzer
